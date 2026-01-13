@@ -1,0 +1,36 @@
+# === .NET Build Folders ===
+bin/
+obj/
+out/
+
+# === Rider IDE files ===
+.idea/
+*.sln.iml
+*.sln.DotSettings.user
+
+# === NuGet Packages ===
+*.nupkg
+**/packages/*
+!**/packages/build/
+!**/packages/repositories.config
+
+# === Logs and temp files ===
+*.log
+*.cache
+*.vspscc
+*.user
+*.suo
+
+# === ASP.NET / Web folders ===
+wwwroot/
+appsettings.*.json
+
+# === OS Generated Files ===
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# === Environment / local settings ===
+*.env
+*.local

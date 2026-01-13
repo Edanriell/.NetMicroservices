@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="docker-compose.dcproj" />
+    <File Path="docker-compose.override.yml" />
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Project Path="AppointmentsApi/AppointmentsApi.csproj" />
+  <Project Path="DocumentsService/DocumentsService.csproj" />
+  <Project Path="Gateway.Ocelot/Gateway.Ocelot.csproj" />
+  <Project Path="Gateway.Yarp/Gateway.Yarp.csproj" />
+</Solution>

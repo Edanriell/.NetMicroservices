@@ -1,0 +1,7 @@
+﻿services:
+  gateway.ocelot:
+    image: gateway.ocelot
+    build:
+      context: .
+      dockerfile: Gateway.Ocelot/Dockerfile
+

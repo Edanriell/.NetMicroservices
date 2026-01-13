@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Choreography/">
+    <Project Path="AppointmentsApi/AppointmentsApi.csproj" />
+    <Project Path="PaymentsApi/PaymentsApi.csproj" />
+    <Project Path="Shared/Shared.csproj" />
+  </Folder>
+  <Folder Name="/Orchestrator/">
+    <Project Path="AppointmentsApi2/AppointmentsApi2.csproj" />
+    <Project Path="PaymentsApi2/PaymentsApi2.csproj" />
+    <Project Path="Shared2/Shared2.csproj" />
+  </Folder>
+</Solution>

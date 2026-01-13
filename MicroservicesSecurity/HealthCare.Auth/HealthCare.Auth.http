@@ -1,0 +1,6 @@
+@HealthCare.Auth_HostAddress = http://localhost:5270
+
+GET {{HealthCare.Auth_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

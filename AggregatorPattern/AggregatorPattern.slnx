@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AggregatorService/AggregatorService.csproj" />
+  <Project Path="AppointmentsApi/AppointmentsApi.csproj" />
+  <Project Path="HealthcareDashboard.UI/HealthcareDashboard.UI.csproj" />
+</Solution>

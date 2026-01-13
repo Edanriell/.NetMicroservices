@@ -1,0 +1,35 @@
+﻿@using System.Reflection
+@using Microsoft.AspNetCore.Components.WebAssembly.Services
+@inject LazyAssemblyLoader LazyAssemblyLoader
+
+<Router AppAssembly="@typeof(App).Assembly" AdditionalAssemblies="assemblies" OnNavigateAsync="NavigateAsync">
+    <Found Context="routeData">
+        <RouteView RouteData="@routeData" DefaultLayout="@typeof(MainLayout)"/>
+        <FocusOnNavigate RouteData="@routeData" Selector="h1"/>
+    </Found>
+    <NotFound>
+        <PageTitle>Not found</PageTitle>
+        <LayoutView Layout="@typeof(MainLayout)">
+            <p role="alert">Sorry, there's nothing at this address.</p>
+        </LayoutView>
+    </NotFound>
+</Router>
+
+@code {
+    private readonly List<Assembly> assemblies = new();
+
+    private async Task NavigateAsync(NavigationContext context)
+    {
+        if (context.Path.StartsWith("appointments"))
+        {
+            var assemblyName = context.Path.Substring(6);
+            var assembly = await LazyAssemblyLoader.LoadAssembliesAsync(
+                new[] { "HealthPortal.Contracts.wasm" });
+            if (assembly != null)
+            {
+                assemblies.AddRange(assembly);
+            }
+        }
+    }
+
+}

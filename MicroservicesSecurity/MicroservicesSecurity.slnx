@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="compose.yaml" />
+  </Folder>
+  <Project Path="AppointmentsApi/AppointmentsApi.csproj" />
+  <Project Path="DocumentsService/DocumentsService.csproj" />
+  <Project Path="Gateway.Ocelot/Gateway.Ocelot.csproj" />
+  <Project Path="Gateway.Yarp/Gateway.Yarp.csproj" />
+  <Project Path="HealthCare.Auth/HealthCare.Auth.csproj" />
+  <Project Path="HealthPortal.Contracts/HealthPortal.Contracts.csproj" />
+  <Project Path="HealthPortal.Frontend/HealthPortal.Frontend.csproj" />
+</Solution>
